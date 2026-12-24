@@ -8,6 +8,10 @@
 
 Cord is an open, vendor-neutral protocol draft for creating and independently verifying cryptographic evidence about AI events.
 
+## Product preview: CORD Asset Passport
+
+See the [English product presentation and fictional example](docs/ASSET-PASSPORT-PREVIEW.md) for a proposed evidence passport for unique physical objects. Local technical preview only; not a live service.
+
 ## What Core v0.1 does
 
 Cord Core uses a `bundle.json` and a `receipt.json`. The verifier checks the bundle schema, canonical bundle hash, and exact bundle-file hash. Verification is offline.
